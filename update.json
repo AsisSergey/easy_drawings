@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "ed",
-  "version": "1.1.5",
-  "url": "https://raw.githubusercontent.com/AsisSergey/easy_drawings/main/easy_drawings_1.1.5.zip",
-  "sha256": "2c4c05f3a737d9e1f289440bee1dd952ab0e034f32a142a0822e70494cef1697",
-  "size": 9574039,
+  "version": "1.1.6",
+  "url": "https://raw.githubusercontent.com/AsisSergey/easy_drawings/main/easy_drawings_1.1.6.zip",
+  "sha256": "4b8cde98b4210cf3b7bbd717956251ffd879221ed73ead49118cd4f222ed4885",
+  "size": 9600346,
   "released": "2026-12-30",
-  "notes": "Автообновление Easy_Drawings: скрипт сам проверяет обновления на GitHub и устанавливает их после закрытия БАЗИС. Лицензия и пресеты сохраняются. Это первая версия с автообновлением — её установите один раз вручную, дальше обновления будут приходить сами.",
-  "sig": "Fa29cDgrKyfhdrsh1-AdaCkAbhuCwa4FMCiZ8EJ7AD3oqb0V7KEjnaq3O1W_ijVcd6fsfHTAwLtYeYGiL7Z1Aw"
+  "notes": "Easy_Drawings v1.1.6: размеры модели на общих видах под углом ракурса; авто-«Образмерить модель» (изделие, блоки, помещение с привязками); 2D-заметки векторными контурами; стена и профили; фурнитура на видах (упрощённая/полная).",
+  "sig": "DEk9wR9z05InKtOWQ4QyVQ616HpzDTR9AkykhPHpvs3YR_8gUcWTdn6jbMyLqt6i659J7jlvn0zl-lkFrj27BQ"
 }
