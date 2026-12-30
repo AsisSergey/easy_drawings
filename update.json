@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "product": "ed",
+  "version": "1.1.5",
+  "url": "https://raw.githubusercontent.com/AsisSergey/easy_drawings/main/easy_drawings_1.1.5.zip",
+  "sha256": "2c4c05f3a737d9e1f289440bee1dd952ab0e034f32a142a0822e70494cef1697",
+  "size": 9574039,
+  "released": "2026-12-30",
+  "notes": "Автообновление Easy_Drawings: скрипт сам проверяет обновления на GitHub и устанавливает их после закрытия БАЗИС. Лицензия и пресеты сохраняются. Это первая версия с автообновлением — её установите один раз вручную, дальше обновления будут приходить сами.",
+  "sig": "Fa29cDgrKyfhdrsh1-AdaCkAbhuCwa4FMCiZ8EJ7AD3oqb0V7KEjnaq3O1W_ijVcd6fsfHTAwLtYeYGiL7Z1Aw"
+}
